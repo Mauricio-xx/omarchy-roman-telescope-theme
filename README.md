@@ -31,6 +31,18 @@ foldable such as the Galaxy Z Fold: the unfolded inner screen (close to
 square, either way up), the tall cover screen (a centred crop) and a 16:9
 desktop, all without upscaling and with room for parallax as home's pages turn.
 
+### Sharper on Omalauncher: `fold/`
+
+Omalauncher scales a wallpaper so its short side is 3/4 of the screen's long
+side, then stretches it to fill the screen
+([#603](https://github.com/SimonSchubert/omalauncher/issues/603)). On a Galaxy
+Z Fold's inner screen (2448 × 1848) that turns any large image soft.
+
+`fold/` has the same twelve views at exactly **2448 × 1836**, cut straight from
+NASA's originals. The launcher then shows them about 1:1 on the unfolded inner
+screen. Copy them to `~/.config/omarchy/backgrounds/roman-telescope/` and
+pick one, for example `background = "fold-01-carina-cosmic-cliffs.jpg"`.
+
 | # | File | Source image | Segment |
 |---|------|--------------|---------|
 | 1 | `01-carina-cosmic-cliffs.jpg` | Carina Nebula Complex | The glowing cavity of the Gum 31 bubble |
@@ -76,6 +88,6 @@ release. NASA images are generally not copyrighted; see
 [NASA's media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
 This theme is not affiliated with or endorsed by NASA.
 
-The wallpapers were cropped from the 25 % and 50 % resolution releases (12.5 %
-for the Milky Way core) and resized with a Lanczos filter; nothing else was
-changed. `crops.txt` lists each segment's position.
+The wallpapers were cropped from NASA's 12.5 %, 25 %, 50 % and 100 % releases
+and resized in linear light with a Lanczos filter and light sharpening. Colours
+were not changed. `crops.txt` lists each segment's position.
