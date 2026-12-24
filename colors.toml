@@ -1,0 +1,41 @@
+# Roman Telescope: the first light of NASA's Nancy Grace Roman Space Telescope.
+# Palette sampled from its first images (December 2026): the black of deep
+# space for the backgrounds, Carina's ionised blue for the accent, starlight for
+# text, and the amber dust of the Milky Way's core for the warm signal colours.
+
+mode = "dark"
+
+accent = "#8ab4ff"
+hyprland_active_border = "rgb(8ab4ff) rgb(f0a35e) 45deg"
+hyprland_inactive_border = "selection"
+
+selection = "#22304f"
+selection_background = "#22304f"
+selection_foreground = "#f3f6ff"
+muted = "#4a5675"
+
+background = "#0a0d18"
+dark_background = "#070912"
+darker_background = "#04050b"
+lighter_background = "#151b2e"
+
+foreground = "#d9e2f2"
+dark_foreground = "#7d8aa8"
+light_foreground = "#b4c2dc"
+bright_foreground = "#f3f6ff"
+
+red = "#e8735f"
+yellow = "#f2c26b"
+orange = "#f0a35e"
+green = "#8fcf9a"
+cyan = "#6fd0e0"
+blue = "#8ab4ff"
+magenta = "#c39cf0"
+brown = "#8a5f3c"
+
+bright_red = "#f4937f"
+bright_yellow = "#f8d68f"
+bright_green = "#ade3b6"
+bright_cyan = "#94e0ec"
+bright_blue = "#abc9ff"
+bright_magenta = "#d6b8f6"

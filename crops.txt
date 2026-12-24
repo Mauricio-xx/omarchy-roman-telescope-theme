@@ -1,0 +1,14 @@
+# name  source  x  y  size  scale   (x, y, size in 1600px-preview units; multiply by scale for source pixels)
+# sources: carina, lmc, orion = 25% release; galactic-center = 12.5%; abell, fornax = 50%
+01-carina-cosmic-cliffs carina 300 105 880 7.1375
+02-carina-blue-veil carina 130 10 600 7.1375
+03-carina-ember-clouds carina 850 150 600 7.1375
+04-orion-nebula orion 230 250 1100 9.039
+05-orion-heart orion 500 500 600 9.039
+06-orion-running-man orion 760 140 560 9.039
+07-galactic-core galactic-center 180 560 800 8.423
+08-galactic-dust galactic-center 520 440 600 8.423
+09-fornax-a fornax 340 90 760 9.449
+10-fornax-ngc1317 fornax 380 190 420 9.449
+11-abell-3128 abell 440 160 640 9.375
+12-lmc-bubbles lmc 880 420 380 8.157
